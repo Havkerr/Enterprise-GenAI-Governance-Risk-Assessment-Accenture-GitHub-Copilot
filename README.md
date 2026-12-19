@@ -30,13 +30,17 @@ My proposed TO-BE process demonstrates how these controls could work together.
 |---|---|---|
 | Business Context and Scope | Define the business problem, objectives and project boundaries. | [View Document](./01-Business-Context-and-Research/Business-Context-and-Scope.pdf) |
 | Case Study Research | Establish the research foundation using publicly available information. | [View Research](./01-Business-Context-and-Research/Case-Study-Research.pdf) |
-| AS-IS Process Model | Visualize the reconstructed AI-assisted development workflow. | [View Process](./02-Business-Process-Modelling/AS-IS-BPMN.png) |
-| Gap Analysis | Identify potential governance gaps and desired controls. | [View Analysis](./03-Gap-and-Root-Cause-Analysis/Gap-and-Root-Cause-Analysis.xlsx) |
-| Root Cause Analysis | Investigate possible underlying causes of selected governance gaps. | [View Analysis](./03-Gap-and-Root-Cause-Analysis/Gap-and-Root-Cause-Analysis.xlsx) |
-| TO-BE Process Model | Present the proposed governance-integrated development workflow. | [View Process](./02-Business-Process-Modelling/TO-BE-BPMN.png) |
-| Gen AI Risk Register | Assess and prioritize risks, define ownership and recommend mitigation strategies. | [View Risk Register](./04-Risk-Assessment/Gen-AI-Risk-Register.xlsx) |
+| AS-IS Process Model | Visualize the reconstructed AI-assisted development workflow. | [View Process](https://drive.google.com/file/d/1qCWC17zJ6Le60nPoUFow2jee5ZX3TFHY/view?usp=sharing) |
+| Gap & Root Cause Analysis | Identify potential governance gaps and desired controls. | [View Analysis](https://docs.google.com/spreadsheets/d/1okvEwSnbC9f_kUidFzDNhr16pMTI1zdr/edit?usp=sharing&ouid=102351375115295484061&rtpof=true&sd=true) |
+| TO-BE Process Model | Present the proposed governance-integrated development workflow. | [View Process](https://drive.google.com/file/d/1QMaxmovVjmh8jvYLxE-X2u8ioF0WBLUG/view?usp=drive_link) |
+| Gen AI Risk Register | Assess and prioritize risks, define ownership and recommend mitigation strategies. | [View Risk Register](https://docs.google.com/spreadsheets/d/1geMpzFievktPOWxOjwunZetdAqJW-p1q/edit?usp=drive_link&ouid=102351375115295484061&rtpof=true&sd=true) |
 
-## 4. Project Objectives
+## 4. References
+
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Accenture – GitHub Copilot Case Study](https://github.com/customer-stories/accenture)
+
+## 5. Project Objectives
 
 - Understand the existing AI-assisted software development process.
 - Identify potential governance gaps and associated business risks.
@@ -44,7 +48,7 @@ My proposed TO-BE process demonstrates how these controls could work together.
 - Design an improved process with appropriate governance controls.
 - Assess, prioritize and recommend mitigation strategies for identified risks.
 
-## 5. Framework and Case Study Applied
+## 6. Framework and Case Study Applied
 
 I used the NIST AI Risk Management Framework to guide my governance assessment and Accenture's GitHub Copilot case study to understand AI adoption in enterprise software development.
 
@@ -58,7 +62,7 @@ I used the NIST AI Risk Management Framework to guide my governance assessment a
 
 The project is informed by NIST AI RMF principles and does not claim full framework compliance.
 
-## 6. Analytical Approach
+## 7. Analytical Approach
 
 I followed a structured business analysis approach, starting with industry research and progressing towards process improvement and risk assessment.
 
@@ -73,7 +77,7 @@ I followed a structured business analysis approach, starting with industry resea
 | TO-BE Analysis | Process redesign | Proposed governance-integrated workflow |
 | Risk Assessment | Likelihood × Impact | Nine assessed risks and mitigation strategies |
 
-## 7. Key Findings
+## 8. Key Findings
 
 My analysis identified potential governance risks across the following areas:
 
@@ -85,7 +89,7 @@ My analysis identified potential governance risks across the following areas:
 
 The proposed improvements focus on integrating preventive controls into the development workflow while minimizing unnecessary manual activities.
 
-## 8. What This Project Demonstrates
+## 9. What This Project Demonstrates
 
 Through this project, I demonstrate my ability to:
 
@@ -98,7 +102,7 @@ Through this project, I demonstrate my ability to:
 - Maintain traceability between business problems, identified risks and proposed solutions.
 - Communicate analytical findings through structured business documentation.
 
-## 9. Tools and Techniques
+## 10. Tools and Techniques
 
 | Tools | Analytical Techniques |
 |---|---|
@@ -107,7 +111,7 @@ Through this project, I demonstrate my ability to:
 | GitHub | 5 Whys Analysis |
 | Markdown | Risk Assessment Matrix |
 
-## 10. Expected Business Outcomes
+## 11. Expected Business Outcomes
 
 The proposed governance improvements are intended to support:
 
@@ -119,7 +123,7 @@ The proposed governance improvements are intended to support:
 
 These are expected outcomes, not measured business results.
 
-## 11. Assumptions and Limitations
+## 12. Assumptions and Limitations
 
 I conducted this project independently using publicly available information and analytical assumptions.
 
@@ -127,10 +131,7 @@ Since Accenture's detailed internal workflows are not publicly available, the AS
 
 The proposed controls have not been implemented or validated within Accenture. Technical implementation, financial assessment and live risk monitoring are outside the scope of this project.
 
-## 12. References
 
-- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
-- [Accenture – GitHub Copilot Case Study](https://github.com/customer-stories/accenture)
 
 ---
 
