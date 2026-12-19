@@ -28,8 +28,8 @@ My proposed TO-BE process demonstrates how these controls could work together.
 
 | Artifact | Purpose | Link |
 |---|---|---|
-| Business Context and Scope | Define the business problem, objectives and project boundaries. | [View Document](./01-Business-Context-and-Research/Business-Context-and-Scope.pdf) |
-| Case Study Research | Establish the research foundation using publicly available information. | [View Research](./01-Business-Context-and-Research/Case-Study-Research.pdf) |
+| Business Context and Scope | Define the business problem, objectives and project boundaries. | [View Document](https://drive.google.com/file/d/1KArgomF7I8M2dyMUMm3nYc5Uz54slbc4/view?usp=sharing) |
+| Case Study Research | Establish the research foundation using publicly available information. | [View Research](https://drive.google.com/file/d/1o685dESfT--MWDd-iw5Uk86GnX6-26Jg/view?usp=sharing) |
 | AS-IS Process Model | Visualize the reconstructed AI-assisted development workflow. | [View Process](https://drive.google.com/file/d/1qCWC17zJ6Le60nPoUFow2jee5ZX3TFHY/view?usp=sharing) |
 | Gap & Root Cause Analysis | Identify potential governance gaps and desired controls. | [View Analysis](https://docs.google.com/spreadsheets/d/1okvEwSnbC9f_kUidFzDNhr16pMTI1zdr/edit?usp=sharing&ouid=102351375115295484061&rtpof=true&sd=true) |
 | TO-BE Process Model | Present the proposed governance-integrated development workflow. | [View Process](https://drive.google.com/file/d/1QMaxmovVjmh8jvYLxE-X2u8ioF0WBLUG/view?usp=drive_link) |
